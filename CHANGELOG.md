@@ -1,3 +1,6 @@
+## 2026-05-23
+* Bump for portainer role to allow systemd docker stacks to build images
+
 ## 2026-05-08
 * Bump for github.com workflow action version upgrade
 
