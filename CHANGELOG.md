@@ -1,3 +1,6 @@
+## 2026-05-31
+* Role cadvisor is now using a dedicated user
+
 ## 2026-05-23
 * Bump for portainer role to allow systemd docker stacks to build images
 
