@@ -1,3 +1,6 @@
+## 2026-06-18
+* Bump ansible_userspace to also link ansible-vault
+
 ## 2026-05-31
 * Role cadvisor is now using a dedicated user
 
