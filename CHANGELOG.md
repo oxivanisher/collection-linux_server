@@ -1,3 +1,6 @@
+## 2026-07-22
+* Bump for linting improvements
+
 ## 2026-06-18
 * Bump ansible_userspace to also link ansible-vault
 
