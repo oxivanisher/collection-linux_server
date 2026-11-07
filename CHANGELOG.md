@@ -1,3 +1,6 @@
+## 2026-11-07
+* Bump for systemd_am_silence to improve duration handling
+
 ## 2026-07-22
 * Bump for linting improvements
 
