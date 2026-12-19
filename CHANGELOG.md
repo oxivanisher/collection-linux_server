@@ -1,3 +1,7 @@
+## 2026-12-19
+* Bump ansible_userspace to detect broken venv
+* Bump html_inventory to detect broken venv
+
 ## 2026-11-07
 * Bump for systemd_am_silence to improve duration handling
 
